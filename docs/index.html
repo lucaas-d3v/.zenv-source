@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ZENV: IDE para Android com Linux dentro</title>
+<meta name="description" content="Escreva, rode e conserte código no celular. O ZENV é uma IDE para Android com um Linux inteiro dentro: o compilador roda no próprio aparelho.">
+<meta name="theme-color" content="#8A4455">
+<meta property="og:title" content="ZENV: IDE para Android com Linux dentro">
+<meta property="og:description" content="Escreva, rode e conserte código no celular. O compilador roda no próprio aparelho.">
+<meta property="og:image" content="https://lucaas-d3v.github.io/.zenv-source/imagens/cartao.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preload" href="fontes/texto-titulo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fontes/texto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#regua">Pular a demonstração</a>
+<main>
+  <header class="topo" id="demo" data-parte>
+    <div class="folha">
+      <div class="abertura">
+        <svg class="nome" viewBox="0 0 400 100" role="img" aria-label="ZENV"><path class="letras" d="M4 5H96V27H4zM4 73H96V95H4zM112 5H186V27H136V39H178V61H136V73H186V95H112zM202 5H228L266 58V5H290V95H264L226 42V95H202zM300 5H327L348 65L369 5H396L362 95H334z"/><path class="diagonal" d="M52 35H94L48 65H6z"/></svg>
+        <h1>Escreva, rode e conserte código no celular</h1>
+        <p>O ZENV é uma IDE para Android com um Linux inteiro dentro. O compilador roda no próprio aparelho, sem servidor e sem conta.</p>
+        <p class="acao"><a class="baixar" id="baixar" href="https://github.com/lucaas-d3v/.zenv-source/releases/latest/download/zenv.apk">Baixar o APK</a>
+        <span class="versao">Android 9 ou mais novo, de 64&nbsp;bits</span></p>
+      </div>
+      <figure class="demo">
+        <div class="aparelho">
+          <picture data-tela="0"><source media="(prefers-color-scheme: dark)" srcset="imagens/demo-1-noite.webp"><img src="imagens/demo-1-dia.webp" width="390" height="800" alt="Editor do ZENV com o arquivo main.zig aberto. A linha 20 usa um nome que não existe, txt."></picture>
+          <picture data-tela="1" hidden><source media="(prefers-color-scheme: dark)" srcset="imagens/demo-2-noite.webp"><img src="imagens/demo-2-dia.webp" width="390" height="800" alt="Terminal aberto embaixo do código. O Zig recusou: use of undeclared identifier txt, na linha 20. Ao lado de “Terminou com código 1” há o botão Ir pro erro."></picture>
+          <picture data-tela="2" hidden><source media="(prefers-color-scheme: dark)" srcset="imagens/demo-3-noite.webp"><img src="imagens/demo-3-dia.webp" width="390" height="800" alt="De volta ao código, na linha 20: “txt não foi declarado”, com o botão Trocar por text. Na régua, a função split tem um ponto vermelho."></picture>
+          <picture data-tela="3" hidden><source media="(prefers-color-scheme: dark)" srcset="imagens/demo-4-noite.webp"><img src="imagens/demo-4-dia.webp" width="390" height="800" alt="A linha 20 agora usa text, e o ponto vermelho sumiu da régua."></picture>
+          <picture data-tela="4" hidden><source media="(prefers-color-scheme: dark)" srcset="imagens/demo-5-noite.webp"><img src="imagens/demo-5-dia.webp" width="390" height="800" alt="Terminal com o resultado: 14 palavras, 3 linhas, maior: programa."></picture>
+          <button class="alvo" type="button" hidden></button>
+        </div>
+        <figcaption><span aria-live="polite" class="passo">Telas do app, com o compilador de verdade.</span></figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <section id="regua" data-parte class="folha">
+    <div class="texto">
+      <h2>A régua mostra o arquivo inteiro</h2>
+      <p>Cada item é uma função, e cada tracinho é uma linha dela. Toque no nome para ir até lá. A função com erro ganha um ponto vermelho.</p>
+      <p>Esta página também tem a sua, aqui embaixo: um item por assunto, um tracinho por linha de texto.</p>
+    </div>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="imagens/regua-noite.webp"><img src="imagens/regua-dia.webp" width="390" height="266" alt="Régua do ZENV embaixo do código, com as funções main, split, count, lines, longest e testes. A split, onde está o cursor, aparece em destaque e com um ponto vermelho." loading="lazy"></picture>
+  </section>
+
+  <section id="teclado" data-parte class="folha">
+    <div class="texto">
+      <h2>As teclas que o teclado do celular não tem</h2>
+      <p>Esc, Tab, Ctrl, setas e símbolos ficam logo acima do teclado, e você escolhe quais símbolos aparecem.</p>
+      <p>Enquanto escreve, o ZENV sugere nomes, mostra os parâmetros da função e aponta o erro na linha. Teclado físico também funciona.</p>
+    </div>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="imagens/teclado-noite.webp"><img src="imagens/teclado-dia.webp" width="390" height="391" alt="Editor com a palavra con sendo escrita e as sugestões const, conta e continue. Embaixo, a fileira com Esc, Tab, Ctrl, setas e Rodar, e outra com símbolos." loading="lazy"></picture>
+  </section>
+
+  <section id="linux" data-parte class="folha">
+    <div class="texto">
+      <h2>Um Linux de verdade, sem root</h2>
+      <p>O terminal abre um Void Linux que mora dentro do app. Instale pacotes com <code>xbps-install</code>, deixe várias sessões abertas e guarde os comandos do projeto como tarefas.</p>
+      <p>Quando o compilador reclama, a linha do erro vira um link para o código.</p>
+    </div>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="imagens/linux-noite.webp"><img src="imagens/linux-dia.webp" width="390" height="224" alt="Terminal antes da instalação: “O terminal usa um Linux dentro do app. Baixa cerca de 160 MB e ocupa 460 MB”, com o botão Baixar e instalar." loading="lazy"></picture>
+  </section>
+
+  <section id="linguagens" data-parte class="folha">
+    <div class="texto">
+      <h2>Linguagens a um toque</h2>
+      <p>O compilador e o autocompletar vêm juntos. O do Java é opcional, porque usa uns 550 MB de memória.</p>
+      <p>Outra linguagem que rode em Linux ARM64 entra com um arquivo <code>.toml</code> seu.</p>
+    </div>
+    <table>
+      <caption>Quanto cada uma baixa</caption>
+      <tbody>
+          <tr><th scope="row">Zig</th><td>zig e zls</td><td>57 MB</td></tr>
+          <tr><th scope="row">Rust</th><td>cargo e rust-analyzer</td><td>376 MB</td></tr>
+          <tr><th scope="row">Python</th><td>python3 e pyright</td><td>57 MB</td></tr>
+          <tr><th scope="row">Go</th><td>go e gopls</td><td>94 MB</td></tr>
+          <tr><th scope="row">C e C++</th><td>clang e clangd</td><td>146 MB</td></tr>
+          <tr><th scope="row">TypeScript</th><td>node e servidor TypeScript</td><td>53 MB</td></tr>
+          <tr><th scope="row">Lua</th><td>lua e lua-language-server</td><td>3 MB</td></tr>
+          <tr><th scope="row">Java</th><td>openjdk, com o jdtls opcional</td><td>110 MB</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="git" data-parte class="folha">
+    <div class="texto">
+      <h2>Git pela tela</h2>
+      <p>Veja o que mudou, marque só os trechos que quer e faça o commit. Branches, conflitos, histórico, enviar e trazer também têm tela.</p>
+      <p>O ZENV cria a chave SSH, e a parte privada dela nunca aparece.</p>
+    </div>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="imagens/git-noite.webp"><img src="imagens/git-dia.webp" width="390" height="500" alt="Diferença do arquivo main.zig, com linhas a mais e a menos e uma caixa marcada para entrar no commit." loading="lazy"></picture>
+  </section>
+
+  <section id="ssh" data-parte class="folha so-texto">
+    <div class="texto">
+      <h2>O projeto pode estar em outro computador</h2>
+    </div>
+    <div class="texto">
+      <p>Abra uma pasta por SSH. Você edita uma cópia no celular, e o programa roda lá.</p>
+      <p>Se a rede cair, continue escrevendo. As mudanças vão quando ela voltar.</p>
+    </div>
+  </section>
+
+  <section id="instalar" data-parte class="folha">
+    <div class="texto">
+      <h2>Instalar</h2>
+      <ol>
+        <li>Baixe o <code>zenv.apk</code> no celular e abra.</li>
+        <li>Se o Android pedir, permita instalar apps do navegador.</li>
+        <li>Siga o tutorial. O Linux é baixado quando você mandar.</li>
+      </ol>
+      <p class="acao"><a class="baixar" href="https://github.com/lucaas-d3v/.zenv-source/releases/latest/download/zenv.apk">Baixar o APK</a>
+      <span class="versao">Android 9 ou mais novo, de 64&nbsp;bits</span></p>
+      <details>
+        <summary>Por que não está na Play Store?</summary>
+        <p>Para entrar na loja, o app teria que seguir uma regra do Android que proíbe rodar programas baixados por ele. Sem isso, não há compilador.</p>
+      </details>
+      <details>
+        <summary>Como sei que o arquivo é este mesmo?</summary>
+        <p>Cada versão tem um <code>zenv.apk.sha256</code> para comparar. Todas são assinadas com a mesma chave, e o Android recusa uma atualização assinada com outra. O SHA-256 do certificado:</p>
+        <p><code class="longo">d7b8a045137b63de94974538178879e2b4135ef3535e0222ba6029ec6e26ff77</code></p>
+      </details>
+      <details>
+        <summary>Já dá para confiar meu código a ele?</summary>
+        <p>É a primeira versão, e ainda foi usada em poucos aparelhos. Envie seu trabalho para um repositório Git com frequência.</p>
+      </details>
+    </div>
+    <figure class="qr">
+      <img src="imagens/qr.svg" width="220" height="220" alt="Código QR com o endereço do APK" loading="lazy">
+      <figcaption>No computador? Aponte a câmera do celular para baixar nele.</figcaption>
+    </figure>
+  </section>
+</main>
+
+<footer class="folha">
+  <p><a href="https://github.com/lucaas-d3v/.zenv-source/issues">Contar um problema</a> <a href="https://github.com/lucaas-d3v/.zenv-source/releases">Todas as versões</a> <a href="https://github.com/lucaas-d3v/.zenv-source/tree/main/proot">Código do PRoot e do talloc</a> <a href="fontes/OFL.txt">Licença das fontes</a></p>
+</footer>
+
+<nav class="regua" aria-label="Partes da página">
+  <div class="itens">
+    <a href="#demo">demo</a>
+    <a href="#regua">régua</a>
+    <a href="#teclado">teclado</a>
+    <a href="#linux">linux</a>
+    <a href="#linguagens">linguagens</a>
+    <a href="#git">git</a>
+    <a href="#ssh">ssh</a>
+    <a href="#instalar">instalar</a>
+  </div>
+  <a class="baixar" href="https://github.com/lucaas-d3v/.zenv-source/releases/latest/download/zenv.apk">Baixar</a>
+</nav>
+</body>
+</html>
