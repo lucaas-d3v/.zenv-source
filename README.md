@@ -6,4 +6,8 @@ IDE para celular Android, com um Linux de verdade dentro do app: edita, compila,
 
 Precisa de Android 9 ou mais novo, em celular de 64 bits (ARM64). O Linux e as linguagens são baixados de dentro do app, quando você manda instalar.
 
-Este repositório tem só as versões prontas, e não o código do app.
+Este repositório tem as versões prontas, e não o código do app.
+
+## PRoot e talloc
+
+O APK leva dois programas de outras pessoas: o [PRoot do Termux](https://github.com/termux/proot) (GPL 2.0 ou posterior), que roda o Linux sem root, e o [talloc](https://talloc.samba.org) (LGPL 3.0 ou posterior), que ele usa. A pasta [`proot`](proot) tem o que compila os dois como eles vão no app: o `compilar.sh` baixa o código original na versão certa, mostra o que muda nele e compila.
