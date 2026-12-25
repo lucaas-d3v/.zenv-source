@@ -1,0 +1,10 @@
+Copyright © 2026 lucaas-d3v. Todos os direitos reservados.
+
+Você pode baixar, instalar e usar o ZENV de graça, inclusive para trabalho. O
+código que você escreve nele é seu. Não é permitido vender o app nem distribuir
+versões modificadas. O ZENV é oferecido como está, sem garantia. Os componentes
+de terceiros seguem as próprias licenças.
+
+O PRoot (GPL 2.0 ou posterior) e o talloc (LGPL 3.0 ou posterior) vão no APK, e
+a pasta proot tem o que é preciso para obter o código deles e compilar. As
+fontes seguem a SIL Open Font License 1.1, em fontes/OFL.txt.

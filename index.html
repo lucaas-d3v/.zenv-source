@@ -65,10 +65,20 @@
   <section id="linux" data-parte class="folha">
     <div class="texto">
       <h2>Um Linux de verdade, sem root</h2>
-      <p>O terminal abre um Void Linux que mora dentro do app. Instale pacotes com <code>xbps-install</code>, deixe várias sessões abertas e guarde os comandos do projeto como tarefas.</p>
-      <p>Quando o compilador reclama, a linha do erro vira um link para o código.</p>
+      <p>O terminal abre um Void Linux que mora dentro do app. Você escolhe o seu usuário ao instalar, e usa <code>sudo xbps-install</code> para os pacotes.</p>
+      <p>Segure e arraste para copiar quanto quiser do terminal, também o que já subiu. Quando o compilador reclama, a linha do erro vira um link para o código.</p>
     </div>
     <picture><source media="(prefers-color-scheme: dark)" srcset="imagens/linux-noite.webp"><img src="imagens/linux-dia.webp" width="390" height="224" alt="Terminal antes da instalação: “O terminal usa um Linux dentro do app. Baixa cerca de 160 MB e ocupa 460 MB”, com o botão Baixar e instalar." loading="lazy"></picture>
+  </section>
+
+  <section id="arquivos" data-parte class="folha so-texto">
+    <div class="texto">
+      <h2>Os arquivos do celular, sem importar</h2>
+    </div>
+    <div class="texto">
+      <p>Com a sua permissão, eles aparecem em <code>~/storage</code>, no terminal.</p>
+      <p>Escreva <code>zenv ~/storage/Download/notas.txt</code> e o arquivo abre no editor. O que você muda é salvo nele mesmo, sem cópia.</p>
+    </div>
   </section>
 
   <section id="linguagens" data-parte class="folha">
@@ -132,7 +142,7 @@
       </details>
       <details>
         <summary>Já dá para confiar meu código a ele?</summary>
-        <p>É a primeira versão, e ainda foi usada em poucos aparelhos. Envie seu trabalho para um repositório Git com frequência.</p>
+        <p>Ele ainda foi usado em poucos aparelhos. Envie seu trabalho para um repositório Git com frequência.</p>
       </details>
     </div>
     <figure class="qr">
@@ -144,6 +154,7 @@
 
 <footer class="folha">
   <p><a href="https://github.com/lucaas-d3v/.zenv-source/issues">Contar um problema</a> <a href="https://github.com/lucaas-d3v/.zenv-source/releases">Todas as versões</a> <a href="https://github.com/lucaas-d3v/.zenv-source/tree/main/proot">Código do PRoot e do talloc</a> <a href="fontes/OFL.txt">Licença das fontes</a></p>
+  <p class="licenca">Copyright © 2026 lucaas-d3v. O ZENV é grátis para usar, inclusive no trabalho, e o código que você escreve nele é seu. Não é permitido vender o app nem distribuir versões modificadas. <a href="https://github.com/lucaas-d3v/.zenv-source/blob/main/LICENSE">Licença completa</a></p>
 </footer>
 
 <nav class="regua" aria-label="Partes da página">
@@ -152,6 +163,7 @@
     <a href="#regua">régua</a>
     <a href="#teclado">teclado</a>
     <a href="#linux">linux</a>
+    <a href="#arquivos">arquivos</a>
     <a href="#linguagens">linguagens</a>
     <a href="#git">git</a>
     <a href="#ssh">ssh</a>

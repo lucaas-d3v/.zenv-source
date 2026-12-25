@@ -164,6 +164,7 @@ details p { margin: 0 0 1rem; }
 
 footer.folha { display: block; padding-block: 5rem 2.5rem; }
 footer p { display: flex; flex-wrap: wrap; gap: .75rem 1.75rem; margin: 0; font-size: 1rem; }
+footer .licenca { display: block; margin-top: 1.5rem; max-width: 68ch; }
 
 /* --- A régua da página: um item por parte, um tracinho por linha de texto --- */
 .regua {
