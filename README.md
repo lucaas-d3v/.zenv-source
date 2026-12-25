@@ -12,6 +12,12 @@ Este repositório tem as versões prontas e o site, e não o código do app.
 
 O ZENV é grátis e de código fechado. Você pode usar inclusive para trabalho, e o código que escreve nele é seu. Não é permitido vender o app nem distribuir versões modificadas. O texto está em [LICENSE](LICENSE).
 
+## Privacidade
+
+O ZENV não tem conta, servidor, propaganda nem rastreador. Mostrar no Discord vem desligado, e a [política de privacidade](https://lucaas-d3v.github.io/.zenv-source/privacidade.html) diz o que vai para lá se você ligar.
+
+O Discord Social SDK, que vai no APK, é da Discord Inc. e segue os termos dela.
+
 ## PRoot e talloc
 
 O APK leva dois programas de outras pessoas: o [PRoot do Termux](https://github.com/termux/proot) (GPL 2.0 ou posterior), que roda o Linux sem root, e o [talloc](https://talloc.samba.org) (LGPL 3.0 ou posterior), que ele usa. A pasta [`proot`](proot) tem o que compila os dois como eles vão no app: o `compilar.sh` baixa o código original na versão certa, mostra o que muda nele e compila.

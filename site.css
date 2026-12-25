@@ -210,3 +210,11 @@ footer .licenca { display: block; margin-top: 1.5rem; max-width: 68ch; }
 /* Uma ação principal por vez: enquanto a do topo está à vista, esta espera. */
 .regua .baixar[hidden] { display: none; }
 @media print { .regua, .alvo { display: none; } }
+
+/* --- Página só de texto --- */
+.lisa { padding-bottom: 0; }
+.documento { display: block; max-width: 42rem; padding-block: 2rem 5rem; }
+.documento h1 { margin-top: 2.5rem; font-size: clamp(2.25rem, 1.6rem + 2.8vw, 3.5rem); line-height: 1.08; }
+.documento h2 { margin-top: 3rem; font-size: 1.5rem; line-height: 1.2; }
+.documento p { margin: 1rem 0 0; }
+.documento ul { margin: 1rem 0 0; padding-left: 1.4rem; }
