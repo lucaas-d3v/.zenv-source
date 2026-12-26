@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ZENV: IDE para Android com Linux dentro</title>
-<meta name="description" content="Escreva, rode e conserte código no celular. O ZENV é uma IDE para Android com um Linux inteiro dentro: o compilador roda no próprio aparelho.">
+<title>ZENV: IDE para Android com Linux dentro, e para o computador</title>
+<meta name="description" content="Escreva, rode e conserte código no celular. O ZENV é uma IDE para Android com um Linux inteiro dentro: o compilador roda no próprio aparelho. Também tem versão para computador com Linux.">
 <meta name="theme-color" content="#8A4455">
 <meta property="og:title" content="ZENV: IDE para Android com Linux dentro">
 <meta property="og:description" content="Escreva, rode e conserte código no celular. O compilador roda no próprio aparelho.">
@@ -29,6 +29,7 @@
         <p>O ZENV é uma IDE para Android com um Linux inteiro dentro. O compilador roda no próprio aparelho, sem servidor e sem conta.</p>
         <p class="acao"><a class="baixar" id="baixar" href="https://github.com/lucaas-d3v/.zenv-source/releases/latest/download/zenv.apk">Baixar o APK</a>
         <span class="versao">Android 9 ou mais novo, de 64&nbsp;bits</span></p>
+        <p class="outra">Usa Linux no computador? <a href="#computador">Tem uma versão para ele</a>.</p>
       </div>
       <figure class="demo">
         <div class="aparelho">
@@ -131,9 +132,27 @@
     </div>
   </section>
 
+  <section id="computador" data-parte class="folha">
+    <div class="texto">
+      <h2>No computador, o ZENV usa o Linux que você já tem</h2>
+      <p>O terminal é o seu shell, com os seus programas, e fica embaixo do código. Abra qualquer pasta, ou escreva <code>zenv arquivo</code> no terminal.</p>
+      <p>Tem mouse, atalhos de teclado e os arquivos sempre à vista, à esquerda. A régua, o Git, o SSH e as linguagens são os mesmos do celular.</p>
+    </div>
+    <div class="texto">
+      <ol>
+        <li>Baixe e extraia o pacote.</li>
+        <li>Na pasta <code>zenv</code>, rode <code>./instalar.sh</code>. Ele instala só para você, sem root.</li>
+        <li>Abra pelo menu de programas.</li>
+      </ol>
+      <p class="acao"><a class="baixar" id="baixar-linux" href="https://github.com/lucaas-d3v/.zenv-source/releases/latest/download/zenv-linux-x86_64.tar.gz">Baixar para Linux</a>
+      <span class="versao" id="versao-linux">Processador x86_64, com Ubuntu 22.04, Debian 12, Fedora 36 ou mais novos</span></p>
+    </div>
+    <picture class="janela"><source media="(prefers-color-scheme: dark)" srcset="imagens/computador-noite.webp"><img src="imagens/computador-dia.webp" width="1100" height="720" alt="Janela do ZENV no computador: arquivos à esquerda, o main.zig aberto na linha com erro e, embaixo, o terminal com a recusa do Zig: use of undeclared identifier." loading="lazy"></picture>
+  </section>
+
   <section id="instalar" data-parte class="folha">
     <div class="texto">
-      <h2>Instalar</h2>
+      <h2>Instalar no celular</h2>
       <ol>
         <li>Baixe o <code>zenv.apk</code> no celular e abra.</li>
         <li>Se o Android pedir, permita instalar apps do navegador.</li>
@@ -157,7 +176,7 @@
     </div>
     <figure class="qr">
       <img src="imagens/qr.svg" width="220" height="220" alt="Código QR com o endereço do APK" loading="lazy">
-      <figcaption>No computador? Aponte a câmera do celular para baixar nele.</figcaption>
+      <figcaption>Aponte a câmera do celular para baixar o APK nele.</figcaption>
     </figure>
   </section>
 </main>
@@ -178,6 +197,7 @@
     <a href="#git">git</a>
     <a href="#ssh">ssh</a>
     <a href="#discord">discord</a>
+    <a href="#computador">computador</a>
     <a href="#instalar">instalar</a>
   </div>
   <a class="baixar" href="https://github.com/lucaas-d3v/.zenv-source/releases/latest/download/zenv.apk">Baixar</a>

@@ -90,17 +90,30 @@ inPage.forEach((a) => watch.observe(a));
 const repo = "https://github.com/lucaas-d3v/.zenv-source";
 fetch("https://api.github.com/repos/lucaas-d3v/.zenv-source/releases/latest")
   .then(async (reply) => {
-    const labels = document.querySelectorAll(".versao");
+    const labels = document.querySelectorAll(".versao:not(#versao-linux)");
+    const linux = document.querySelector("#baixar-linux");
+    const linuxLabel = document.querySelector("#versao-linux");
     if (reply.status === 404) {
       labels.forEach((l) => { l.textContent = "A primeira versão ainda não foi publicada."; });
+      linuxLabel.textContent = "Ainda não foi publicada.";
       document.querySelectorAll(".baixar").forEach((a) => { a.href = `${repo}/releases`; });
       return;
     }
     if (!reply.ok) return;
     const release = await reply.json();
-    const apk = release.assets.find((a) => a.name === "zenv.apk");
-    if (!apk) return;
-    const size = (apk.size / 1e6).toLocaleString("pt-BR", { maximumFractionDigits: 1 });
-    labels.forEach((l) => { l.textContent = `Versão ${release.tag_name.replace(/^v/, "")}, ${size} MB. Android 9 ou mais novo, de 64\u00a0bits`; });
+    const about = (file) => {
+      const size = (file.size / 1e6).toLocaleString("pt-BR", { maximumFractionDigits: 1 });
+      return `Versão ${release.tag_name.replace(/^v/, "")}, ${size} MB.`;
+    };
+    const find = (name) => release.assets.find((a) => a.name === name);
+    const pack = find("zenv-linux-x86_64.tar.gz");
+    if (pack) {
+      linuxLabel.textContent = `${about(pack)} ${linuxLabel.textContent}`;
+    } else {
+      linux.href = `${repo}/releases`;
+      linuxLabel.textContent = "Sai na próxima versão. A de agora é só para celular.";
+    }
+    const apk = find("zenv.apk");
+    if (apk) labels.forEach((l) => { l.textContent = `${about(apk)} Android 9 ou mais novo, de 64\u00a0bits`; });
   })
   .catch(() => {});

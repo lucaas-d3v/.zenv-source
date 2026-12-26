@@ -1,10 +1,12 @@
 # ZENV
 
-IDE para celular Android, com um Linux de verdade dentro do app: edita, compila, roda e faz commit sem sair dela.
+IDE para celular Android, com um Linux de verdade dentro do app, e para computador com Linux: edita, compila, roda e faz commit sem sair dela.
 
-**[Baixar o APK mais novo](https://github.com/lucaas-d3v/.zenv-source/releases/latest/download/zenv.apk)** · [o site](https://lucaas-d3v.github.io/.zenv-source/) · [todas as versões](https://github.com/lucaas-d3v/.zenv-source/releases)
+**[Baixar o APK](https://github.com/lucaas-d3v/.zenv-source/releases/latest/download/zenv.apk)** · **[Baixar para Linux](https://github.com/lucaas-d3v/.zenv-source/releases/latest)** · [o site](https://lucaas-d3v.github.io/.zenv-source/) · [todas as versões](https://github.com/lucaas-d3v/.zenv-source/releases)
 
-Precisa de Android 9 ou mais novo, em celular de 64 bits (ARM64). O Linux e as linguagens são baixados de dentro do app, quando você manda instalar.
+No celular, precisa de Android 9 ou mais novo, de 64 bits (ARM64). O Linux e as linguagens são baixados de dentro do app, quando você manda instalar.
+
+No computador, precisa de Linux x86_64 com glibc 2.35 ou mais nova (Ubuntu 22.04, Debian 12, Fedora 36 ou depois deles). Extraia o pacote e rode `./instalar.sh`: ele instala só para você, sem root. `./instalar.sh --remover` tira.
 
 Este repositório tem as versões prontas e o site, e não o código do app.
 

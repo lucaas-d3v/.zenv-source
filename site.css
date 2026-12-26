@@ -88,6 +88,7 @@ code { white-space: nowrap; font: .92em/1.5 Mono, ui-monospace, monospace; }
   font-size: 1.125rem;
   text-decoration: none;
 }
+.outra { font-size: 1rem !important; }
 .baixar:active { transform: scale(.98); }
 .topo .baixar { background: var(--diagonal); color: var(--tinta); }
 
@@ -137,6 +138,11 @@ main > section { padding-top: clamp(5rem, 11vw, 9rem); align-items: center; }
 @media (min-width: 60rem) { .so-texto .texto > p:first-child { margin-top: 0; } main > .so-texto { align-items: start; } }
 .texto p { margin: 1.1rem 0 0; }
 section picture img { width: 100%; max-width: var(--aparelho); border: 1px solid var(--borda); border-radius: 14px; }
+
+/* A janela do computador é larga: ocupa as duas colunas. */
+@media (min-width: 60rem) { .janela { grid-column: 1 / -1; margin-top: 1rem; } #computador { align-items: start; } #computador ol { margin-top: .35rem; } }
+section .janela img { max-width: none; }
+#computador .acao { margin-top: 2rem; }
 
 table { width: 100%; max-width: var(--aparelho); border-collapse: collapse; line-height: 1.35; }
 caption { padding-bottom: .5rem; text-align: left; color: var(--suave); font-size: 1rem; }
